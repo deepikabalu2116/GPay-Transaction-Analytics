@@ -1,41 +1,36 @@
 # GPay Transaction Analytics Dashboard
 
-## Project Overview
-An interactive Power BI dashboard built to analyze synthetic digital payment transaction data. The dashboard provides insights into transaction performance, payment methods, categories, and daily transaction trends.
+An interactive Power BI dashboard analyzing 5,000 synthetic digital payment transactions by status, payment method, category and daily trend.
 
-## Dashboard Preview
-![GPay Transaction Analytics Dashboard](dashboard.png)
-
-## Key Features
-- KPI cards for total, successful, failed, and pending transactions.
-- Transaction success rate and transaction value analysis.
-- Interactive filters for city, month, payment method, and status.
-- Transaction status distribution using a donut chart.
-- Daily transaction trend using a line chart.
-- Payment method comparison using a column chart.
-- Transaction amount by category using a bar chart.
-
-## Tools Used
-- Power BI Desktop
-- Power Query
-- DAX
-- Data Visualization
+![GPay Transaction Analytics Dashboard](google%20pay%20dashboard.png)
 
 ## Key Metrics
-- Total Transactions: 5,000
-- Successful Transactions: 4,704
-- Failed Transactions: 235
-- Pending Transactions: 61
-- Transaction Success Rate: 94.08%
+
+| Metric | Value |
+|---|---|
+| Total transactions | 5,000 |
+| Successful | 4,704 |
+| Failed | 235 |
+| Pending | 61 |
+| Success rate | 94.08% |
+
+## Features
+
+- KPI cards for transaction counts, success rate and transaction value
+- Filters for city, month, payment method and status
+- Donut chart: transaction status distribution
+- Line chart: daily transaction trend
+- Column chart: payment method comparison
+- Bar chart: transaction amount by category
+
+## Tools Used
+
+Power BI Desktop, Power Query, DAX
 
 ## Dataset
-This project uses synthetic transaction data for learning and demonstration purposes. It does not represent actual Google Pay customer transactions.
 
-## Learning Outcomes
-- Data cleaning and preparation
-- KPI creation using DAX
-- Interactive dashboard design
-- Business data analysis and visualization
+The data is synthetic and created for learning and demonstration. It does not represent real Google Pay transactions, and this project is not affiliated with Google Pay.
 
 ## Author
-Deepika B 
+
+Deepika B
